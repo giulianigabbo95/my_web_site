@@ -1,37 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-<head>
-	<meta charset="UTF-8">
-	<title>Gabriele Giuliani</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="assets/css/style.css">
-</head>
+	<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profilo - Gabriele Giuliani</title>
 
-<body>
+    <link
+		rel="stylesheet"
+		href="https://pyscript.net/releases/2023.11.1/core.css"
+    />
+    <script
+		type="module"
+		src="https://pyscript.net/releases/2023.11.1/core.js"
+    ></script>
+    <link
+		rel="stylesheet"
+		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
+	</head>
+	<body>
+    <div class="container fade-in-up">
+		<header>
+        <img
+			src="https://github.com/giulianigabbo95.png"
+			alt="Profilo"
+			class="profile-icon"
+        />
+        <h1>Gabriele Giuliani</h1>
+        <p class="subtitle">Cybersecurity | Business Intelligence | Software Development</p>
+		</header>
 
-<nav>
-	<strong>giulianigabbo95</strong>
-	<div>
-    <a href="index.html">Home</a>
-    <a href="about.html">Chi sono</a>
-    <a href="projects.html">Progetti</a>
-    <a href="contact.html">Contatti</a>
-	</div>
-</nav>
+		<div class="section">
+        <h2><i class="fas fa-user"></i>Chi Sono</h2>
+        <p>
+			Laureato in Informatica e Cybersecurity, con interesse per analisi dei dati e sviluppo software, alla ricerca di una posizione junior in ambito sicurezza.
+        </p>
+		</div>
 
-<header class="hero">
-	<img src="assets/img/propic.png" alt="Foto profilo" class="profile">
-	<h1>Ciao, sono Gabriele Giuliani</h1>
-	<p>Cyber Security & Data Analyst | Sotware Developer</p>
-	<a href="contact.html" class="btn">Contattami</a>
-</header>
+		<div class="section">
+        <h2><i class="fas fa-briefcase"></i>Esperienza</h2>
+        <div class="card-experience">
+			<p>
+            <strong>Keplerus Data Science</strong> | Business Intelligence Analyst
+			</p>
+			<p class="details">
+            Attività di analisi e modellazione dei dati a supporto dei processi decisionali aziendali.
+			Sviluppo di report e dashboard per il monitoraggio delle KPI e l'analisi delle performance.
+			</p>
+        </div>
+		</div>
 
-<div class="container">
-	<div class="card">
-    <h2>Benvenuto!</h2>
-    <p>Questo è il mio sito portfolio dove mostro i miei progetti e competenze.</p>
-	</div>
-</div>
+		<div class="section">
+        <h2><i class="fas fa-code"></i>Competenze Tecniche</h2>
+        <p>Clicca per avviare il rendering dello stack:</p>
+        <button id="btn-skills" py-click="carica_competenze">
+			<i class="fas fa-terminal"></i> Inizializza Stack
+        </button>
+        <div id="skills-container" class="skills-list"></div>
+		</div>
 
-</body>
+		<div class="section">
+        <h2><i class="fas fa-address-card"></i>Contatti</h2>
+        <div class="contact-links">
+			<a href="mailto:glngab95@gmail.com"
+            ><i class="fas fa-envelope"></i>Email</a
+			>
+			<a href="https://github.com/giulianigabbo95" target="_blank"
+            ><i class="fab fa-github"></i>GitHub</a
+			>
+			<a
+            href="https://www.linkedin.com/in/ga"
+            target="_blank"
+            ><i class="fab fa-linkedin"></i>LinkedIn</a
+			>
+        </div>
+		</div>
+    </div>
+
+    <py-script src="script/script.py"></py-script>
+	</body>
 </html>
