@@ -1,37 +1,155 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-	<meta charset="UTF-8">
-	<title>Gabriele Giuliani</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Gabriele Giuliani | Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio personale di Gabriele Giuliani: cybersecurity, data analysis e sviluppo software."
+  />
+
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 
 <body>
+  <main class="container fade-in-up">
+    <header class="hero">
+      <img
+        src="assets/img/propic.png"
+        alt="Foto profilo di Gabriele Giuliani"
+        class="profile-icon"
+      />
 
-<nav>
-	<strong>giulianigabbo95</strong>
-	<div>
-    <a href="index.html">Home</a>
-    <a href="about.html">Chi sono</a>
-    <a href="projects.html">Progetti</a>
-    <a href="contact.html">Contatti</a>
-	</div>
-</nav>
+      <h1>Gabriele Giuliani</h1>
+      <p class="subtitle">Cyber Security & Data Analyst | Software Developer</p>
 
-<header class="hero">
-	<img src="assets/img/propic.png" alt="Foto profilo" class="profile">
-	<h1>Ciao, sono Gabriele Giuliani</h1>
-	<p>Cyber Security & Data Analyst | Sotware Developer</p>
-	<a href="contact.html" class="btn">Contattami</a>
-</header>
+      <div class="hero-actions">
+        <a href="mailto:glngab95@email.com" class="btn">
+          <i class="fas fa-envelope"></i>
+          Contattami
+        </a>
 
-<div class="container">
-	<div class="card">
-    <h2>Benvenuto!</h2>
-    <p>Questo è il mio sito portfolio dove mostro i miei progetti e competenze.</p>
-	</div>
-</div>
+        <a href="#projects" class="btn btn-secondary">
+          <i class="fas fa-folder-open"></i>
+          Progetti
+        </a>
+      </div>
+    </header>
 
+    <section class="section" id="about">
+      <h2><i class="fas fa-user"></i> Chi Sono</h2>
+
+      <p>
+        Laureato in Informatica e Cybersecurity, con interesse per sicurezza
+        informatica, analisi dei dati e sviluppo software. Le esperienze
+        lavorative in contesti non IT mi hanno permesso di sviluppare
+        adattabilità, problem solving e responsabilità operativa.
+      </p>
+
+      <p>
+        Attualmente sono alla ricerca di una posizione junior in ambito
+        cybersecurity per applicare e consolidare le competenze acquisite
+        durante il percorso di studi, con l'obiettivo di crescere
+        professionalmente nel settore.
+      </p>
+    </section>
+
+    <section class="section" id="skills">
+      <h2><i class="fas fa-code"></i> Competenze Tecniche</h2>
+
+      <p>Clicca per vedere le mie skills principali:</p>
+
+      <button id="btn-skills" type="button">
+        <i class="fas fa-terminal"></i>
+        Inizializza Stack
+      </button>
+
+      <div id="skills-container" class="skills-list"></div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2><i class="fas fa-briefcase"></i> Progetti</h2>
+
+      <div class="projects-grid">
+        <button class="project-card" type="button" data-project="image-recognizer">
+          <i class="fas fa-image"></i>
+          <span>Image Recognizer Bot</span>
+        </button>
+
+        <button class="project-card" type="button" data-project="workshop-denuncia">
+          <i class="fas fa-file-shield"></i>
+          <span>Workshop Denuncia @via Web</span>
+        </button>
+
+        <button class="project-card" type="button" data-project="tsea">
+          <i class="fas fa-notes-medical"></i>
+          <span>Tessera Sanitaria Elettronica Avanzata - TSEA</span>
+        </button>
+
+        <button class="project-card" type="button" data-project="arkadia">
+          <i class="fas fa-store"></i>
+          <span>Arkadia Pub 4.0</span>
+        </button>
+
+        <button class="project-card" type="button" data-project="monichol">
+          <i class="fas fa-heart-pulse"></i>
+          <span>Monichol</span>
+        </button>
+
+        <button class="project-card" type="button" data-project="avgs">
+          <i class="fas fa-plane-departure"></i>
+          <span>Automatic Vacation Generator System - AVGS</span>
+        </button>
+
+        <button class="project-card" type="button" data-project="database-mercatino">
+          <i class="fas fa-database"></i>
+          <span>Database Mercatino dell'Usato</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <h2><i class="fas fa-address-card"></i> Contatti</h2>
+
+      <div class="contact-links">
+        <a href="mailto:glngab95@email.com">
+          <i class="fas fa-envelope"></i>
+          Email
+        </a>
+
+        <a href="https://github.com/giulianigabbo95" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github"></i>
+          GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/gabriele-giuliani-22b862234" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-linkedin"></i>
+          LinkedIn
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-overlay" id="project-modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Chiudi modale">
+        <i class="fas fa-xmark"></i>
+      </button>
+
+      <h3 id="modal-title"></h3>
+      <p id="modal-description"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/script.js"></script>
 </body>
 </html>

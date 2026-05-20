@@ -8,3 +8,12 @@ Thumbs.db
 
 # File temporanei
 *.log
+
+# Ambiente locale
+.env
+.venv/
+venv/
+
+# Cache
+__pycache__/
+.cache/
